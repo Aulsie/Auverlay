@@ -16,6 +16,14 @@ The lyrics float over whatever you have open. (These backgrounds are drawn examp
 | **Handwritten** on a video | **Marker** on a notes app |
 | ![Handwritten lyrics over a video](docs/images/on-video.png) | ![Marker lyrics over a notes app](docs/images/on-notes.png) |
 
+## A new theme every song
+
+Auverlay can change the theme by itself each time a new song starts. Just switch it on:
+
+1. Open Auverlay and go to **Themes**.
+2. Turn on **Change theme every song**.
+3. Want only your favourites? Tick the themes you like (at least two).
+
 ## Get it
 
 1. Go to the [latest release](../../releases/latest) and download the file that starts with **Auverlay-Setup**.
@@ -39,7 +47,7 @@ Works on Windows 10 and 11, 64-bit, with the **Spotify desktop app**.
 ## What you get
 
 - **24 themes**: big posters, neon signs, liquid letters, a jeepney signboard, a newspaper and more.
-- A **different theme for every song**, if you like. You choose which ones.
+- A **new theme every song**, when you switch it on.
 - Your own **colours, font, size** and see-through level.
 - **Green screen** mode for streaming and Discord.
 - Lyrics a bit early or late? Nudge the **timing**.
