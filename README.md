@@ -6,6 +6,16 @@ Play a song in Spotify and the words appear over whatever you're doing: a game, 
 
 ![Nine of the lyric themes](docs/images/themes.png)
 
+## On top of your apps
+
+The lyrics float over whatever you have open. (These backgrounds are drawn examples.)
+
+| **Neon Sign** on a game | **Kinetic Stack** on a code editor |
+|---|---|
+| ![Neon Sign lyrics over a game](docs/images/on-game.png) | ![Kinetic Stack lyrics over a code editor](docs/images/on-editor.png) |
+| **Handwritten** on a video | **Marker** on a notes app |
+| ![Handwritten lyrics over a video](docs/images/on-video.png) | ![Marker lyrics over a notes app](docs/images/on-notes.png) |
+
 ## Get it
 
 1. Go to the [latest release](../../releases/latest) and download the file that starts with **Auverlay-Setup**.
